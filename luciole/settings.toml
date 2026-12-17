@@ -1,0 +1,14 @@
+schema_version = 1
+
+[browser]
+background_opacity = 0.55
+center_tabs = true
+color_scheme = "dark"
+grid_icon_size = 64
+preview_width = 288
+show_hidden = true
+show_network = false
+show_preview = false
+sidebar_width = 160
+thumbnail_cache_mib = 16
+view_mode = "grid"
