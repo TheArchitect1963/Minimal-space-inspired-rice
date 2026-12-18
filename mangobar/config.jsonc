@@ -20,8 +20,7 @@
         // "keyboardlayout",
         "pulseaudio",
         "clock#date",
-        "clock#time",
-        "custom/power"
+        "clock#time"
     ],
 
     "workspaces": {
@@ -63,11 +62,5 @@
     "tray": {
         "icon-size": 25,
         "spacing": 10
-    },
-
-    "custom/power": {
-        "format": "󰣇",
-        "on-click": "wlogout -C ~/.config/mango/wlogout/style.css -l ~/.config/mango/wlogout/layout -b 6 --protocol layer-shell",
-        "on-click-right": "sleep 0.1s && swaync-client -t -sw"
     }
 }

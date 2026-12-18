@@ -80,7 +80,7 @@
 
 /* Right-side system modules */
 #clock {
-    background-color: #c6a0f6;
+    background-color: #cba6f7;
     color: #1b1a1a;
 }
 /* Date module (clock#date), separate from time */
@@ -99,13 +99,6 @@
 #keyboardlayout {
     background-color: #bd788a;
     color: #1b1a1a;
-}
-
-/* Custom modules use #custom-<name> (e.g. custom/power -> #custom-power) */
-#custom-power {
-    margin: 0px 5px;
-    background-color: #ee99a0;
-    color: #1e2030;
 }
 
 #tray {
